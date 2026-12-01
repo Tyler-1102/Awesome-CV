@@ -1,0 +1,2152 @@
+{
+  "documentId": "11PPEGGWA5G-0OhNsyKAB36yge8OxsII7cla0iKBNnCE",
+  "tabId": "t.0",
+  "sourceRevision": "AHj4eMR0TZLnPMZy-p4fYUFQBxAutM84x6vJ0viF09ACRAnnKQQYaBVYHHUu9c5Ub9TDOLL1VioUqgiPk1MdkIcEUDUvniD99OE7WKzG2T0",
+  "sourcePages": 2,
+  "expectedSectionCount": 1,
+  "paragraphs": [
+    {
+      "start": 1,
+      "end": 15,
+      "text": "Sanghyeop Lee",
+      "type": "text"
+    },
+    {
+      "start": 15,
+      "end": 76,
+      "text": "Yongin, South Korea • hyeop7285@gmail.com • +82 10-9927-7285",
+      "type": "text"
+    },
+    {
+      "start": 76,
+      "end": 121,
+      "text": "Portfolio: leesanghyeop-portfolio.vercel.app",
+      "type": "text"
+    },
+    {
+      "start": 121,
+      "end": 129,
+      "text": "Summary",
+      "type": "heading"
+    },
+    {
+      "start": 129,
+      "end": 385,
+      "text": "Psychology graduate with HRM certification and over two years of operations experience. Combines records administration and supplier coordination with peer onboarding, workflow documentation, and Korean labor-law study to support HR and office operations.",
+      "type": "text"
+    },
+    {
+      "start": 385,
+      "end": 414,
+      "text": "Education and Qualifications",
+      "type": "heading"
+    },
+    {
+      "start": 414,
+      "end": 440,
+      "text": "Ajou University\tSuwon, KR",
+      "type": "text"
+    },
+    {
+      "start": 440,
+      "end": 496,
+      "text": "Bachelor’s Degree in Psychology; GPA 3.55/4.50\tFeb 2021",
+      "type": "text"
+    },
+    {
+      "start": 496,
+      "end": 603,
+      "text": "Certifications: HRM Expert, Korea Certified Public Labor Attorneys Association (Jul 2026); ADsP (Mar 2023)",
+      "type": "text"
+    },
+    {
+      "start": 603,
+      "end": 697,
+      "text": "Labor-law study: employment contracts, wages, working hours, annual leave, and severance pay.",
+      "type": "text"
+    },
+    {
+      "start": 697,
+      "end": 708,
+      "text": "Experience",
+      "type": "heading"
+    },
+    {
+      "start": 708,
+      "end": 735,
+      "text": "Gongteo English\tYongin, KR",
+      "type": "text"
+    },
+    {
+      "start": 735,
+      "end": 784,
+      "text": "Part-time English Instructor\tDec 2023 – Sep 2024",
+      "type": "text"
+    },
+    {
+      "start": 784,
+      "end": 931,
+      "text": "Maintained attendance, assessment, and new-enrollment records for about 30 students in Excel and the academy system; shared progress with parents.",
+      "type": "bullet"
+    },
+    {
+      "start": 931,
+      "end": 1003,
+      "text": "Organized monthly academy events and checked textbook inventory weekly.",
+      "type": "bullet"
+    },
+    {
+      "start": 1003,
+      "end": 1040,
+      "text": "Semi Industry Co., Ltd.\tHwaseong, KR",
+      "type": "text"
+    },
+    {
+      "start": 1040,
+      "end": 1113,
+      "text": "Production Staff — Materials and Shipment Operations\tMar 2021 – Apr 2023",
+      "type": "text"
+    },
+    {
+      "start": 1113,
+      "end": 1282,
+      "text": "Coordinated orders and delivery dates with two suppliers and internal teams; maintained purchasing and inventory records and verified deliveries against delivery notes.",
+      "type": "bullet"
+    },
+    {
+      "start": 1282,
+      "end": 1413,
+      "text": "Expedited an urgent material delivery from four business days to one, coordinating production priorities to help prevent downtime.",
+      "type": "bullet"
+    },
+    {
+      "start": 1413,
+      "end": 1497,
+      "text": "Attended labor-management consultation meetings as a member of the production team.",
+      "type": "bullet"
+    },
+    {
+      "start": 1497,
+      "end": 1563,
+      "text": "Korea Institute of Science and Technology Information\tDaejeon, KR",
+      "type": "text"
+    },
+    {
+      "start": 1563,
+      "end": 1624,
+      "text": "Data Curation Assistant — Temporary Role\tSep 2020 – Dec 2020",
+      "type": "text"
+    },
+    {
+      "start": 1624,
+      "end": 1796,
+      "text": "Processed text from about 1,100 research papers and curated R&D report data; checked assigned records for omissions, inconsistent institution names, and formatting errors.",
+      "type": "bullet"
+    },
+    {
+      "start": 1796,
+      "end": 1817,
+      "text": "Relevant HR Projects",
+      "type": "heading"
+    },
+    {
+      "start": 1817,
+      "end": 1854,
+      "text": "NOTAV Labor Management Service\tSSAFY",
+      "type": "text"
+    },
+    {
+      "start": 1854,
+      "end": 1902,
+      "text": "Two-person Training Project\tNov 2025 – Dec 2025",
+      "type": "text"
+    },
+    {
+      "start": 1902,
+      "end": 2066,
+      "text": "Translated labor-law research into eligibility rules for six areas, linking employment terms and actual attendance to estimated wages and entitlement explanations.",
+      "type": "bullet"
+    },
+    {
+      "start": 2066,
+      "end": 2211,
+      "text": "Built 21 automated tests covering weekly holiday pay, annual leave, severance pay, and working hours, including absence and short-service cases.",
+      "type": "bullet"
+    },
+    {
+      "start": 2211,
+      "end": 2245,
+      "text": "Team Onboarding Improvement\tSSAFY",
+      "type": "text"
+    },
+    {
+      "start": 2245,
+      "end": 2295,
+      "text": "Peer Training and Workflow Documentation\tMar 2026",
+      "type": "text"
+    },
+    {
+      "start": 2295,
+      "end": 2458,
+      "text": "Provided one-to-one onboarding for a new teammate and turned their questions into a five-part Jira/Git workflow guide; confirmed actual use and positive feedback.",
+      "type": "bullet"
+    },
+    {
+      "start": 2458,
+      "end": 2479,
+      "text": "Skills and Languages",
+      "type": "heading"
+    },
+    {
+      "start": 2479,
+      "end": 2567,
+      "text": "Tools: Excel (records management), Word, PowerPoint, Python, in-house ERP, Jira, Notion",
+      "type": "text"
+    },
+    {
+      "start": 2567,
+      "end": 2660,
+      "text": "Languages: Korean (native); English: TOEIC 940 (Dec 2024), OPIc Intermediate High (Oct 2026)",
+      "type": "text"
+    },
+    {
+      "start": 2660,
+      "end": 2756,
+      "text": "Training: SSAFY Python/AI track, 1,628 hours (Jul 2025 – Jun 2026); Excellence Award (May 2026)",
+      "type": "text"
+    }
+  ],
+  "requests": [
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2945,
+          "endIndex": 2946,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2843,
+          "endIndex": 2944,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 2843,
+          "tabId": "t.0"
+        },
+        "text": "Training: SSAFY Python/AI track, 1,628 hours (Jul 2025 – Jun 2026); Excellence Award (May 2026)"
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2663,
+          "endIndex": 2749,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 2663,
+          "tabId": "t.0"
+        },
+        "text": "Tools: Excel (records management), Word, PowerPoint, Python, in-house ERP, Jira, Notion"
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2641,
+          "endIndex": 2642,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2515,
+          "endIndex": 2640,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 2515,
+          "tabId": "t.0"
+        },
+        "text": "Provided one-to-one onboarding for a new teammate and turned their questions into a five-part Jira/Git workflow guide; confirmed actual use and positive feedback."
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2469,
+          "endIndex": 2514,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 2469,
+          "tabId": "t.0"
+        },
+        "text": "Peer Training and Workflow Documentation\tMar 2026"
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2410,
+          "endIndex": 2468,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 2410,
+          "tabId": "t.0"
+        },
+        "text": "Team Onboarding Improvement\tSSAFY"
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2384,
+          "endIndex": 2410,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2383,
+          "endIndex": 2384,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2220,
+          "endIndex": 2382,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 2220,
+          "tabId": "t.0"
+        },
+        "text": "Built 21 automated tests covering weekly holiday pay, annual leave, severance pay, and working hours, including absence and short-service cases."
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 2092,
+          "endIndex": 2220,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 1911,
+          "endIndex": 2091,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 1911,
+          "tabId": "t.0"
+        },
+        "text": "Translated labor-law research into eligibility rules for six areas, linking employment terms and actual attendance to estimated wages and entitlement explanations."
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 1804,
+          "endIndex": 1825,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 1804,
+          "tabId": "t.0"
+        },
+        "text": "Relevant HR Projects"
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 1803,
+          "endIndex": 1804,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 1616,
+          "endIndex": 1802,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 1616,
+          "tabId": "t.0"
+        },
+        "text": "Processed text from about 1,100 research papers and curated R&D report data; checked assigned records for omissions, inconsistent institution names, and formatting errors."
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 1488,
+          "tabId": "t.0"
+        },
+        "text": "Attended labor-management consultation meetings as a member of the production team."
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 1311,
+          "endIndex": 1487,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 1311,
+          "tabId": "t.0"
+        },
+        "text": "Expedited an urgent material delivery from four business days to one, coordinating production priorities to help prevent downtime."
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 1122,
+          "endIndex": 1310,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 1122,
+          "tabId": "t.0"
+        },
+        "text": "Coordinated orders and delivery dates with two suppliers and internal teams; maintained purchasing and inventory records and verified deliveries against delivery notes."
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 1011,
+          "endIndex": 1012,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 908,
+          "endIndex": 1010,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 908,
+          "tabId": "t.0"
+        },
+        "text": "Organized monthly academy events and checked textbook inventory weekly."
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 726,
+          "endIndex": 907,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 726,
+          "tabId": "t.0"
+        },
+        "text": "Maintained attendance, assessment, and new-enrollment records for about 30 students in Excel and the academy system; shared progress with parents."
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 649,
+          "endIndex": 650,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 648,
+          "endIndex": 649,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 647,
+          "endIndex": 648,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 635,
+          "endIndex": 636,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 531,
+          "endIndex": 634,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 531,
+          "tabId": "t.0"
+        },
+        "text": "Labor-law study: employment contracts, wages, working hours, annual leave, and severance pay."
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 368,
+          "endIndex": 423,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 368,
+          "tabId": "t.0"
+        },
+        "text": "Bachelor’s Degree in Psychology; GPA 3.55/4.50\tFeb 2021"
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 312,
+          "endIndex": 313,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 91,
+          "endIndex": 311,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 91,
+          "tabId": "t.0"
+        },
+        "text": "Psychology graduate with HRM certification and over two years of operations experience. Combines records administration and supplier coordination with peer onboarding, workflow documentation, and Korean labor-law study to support HR and office operations."
+      }
+    },
+    {
+      "insertText": {
+        "location": {
+          "index": 82,
+          "tabId": "t.0"
+        },
+        "text": "Portfolio: leesanghyeop-portfolio.vercel.app"
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 20,
+          "endIndex": 21,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 18,
+          "endIndex": 20,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 17,
+          "endIndex": 18,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 16,
+          "endIndex": 17,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "deleteContentRange": {
+        "range": {
+          "startIndex": 1,
+          "endIndex": 2,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "updateDocumentStyle": {
+        "tabId": "t.0",
+        "documentStyle": {
+          "marginTop": {
+            "magnitude": 36,
+            "unit": "PT"
+          },
+          "marginBottom": {
+            "magnitude": 36,
+            "unit": "PT"
+          },
+          "marginLeft": {
+            "magnitude": 39.6,
+            "unit": "PT"
+          },
+          "marginRight": {
+            "magnitude": 39.6,
+            "unit": "PT"
+          },
+          "marginHeader": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "marginFooter": {
+            "magnitude": 18,
+            "unit": "PT"
+          }
+        },
+        "fields": "marginTop,marginBottom,marginLeft,marginRight,marginHeader,marginFooter"
+      }
+    },
+    {
+      "updateSectionStyle": {
+        "range": {
+          "startIndex": 1,
+          "endIndex": 2756,
+          "tabId": "t.0"
+        },
+        "sectionStyle": {
+          "marginTop": {
+            "magnitude": 36,
+            "unit": "PT"
+          },
+          "marginBottom": {
+            "magnitude": 36,
+            "unit": "PT"
+          },
+          "marginLeft": {
+            "magnitude": 39.6,
+            "unit": "PT"
+          },
+          "marginRight": {
+            "magnitude": 39.6,
+            "unit": "PT"
+          },
+          "marginHeader": {
+            "magnitude": 18,
+            "unit": "PT"
+          },
+          "marginFooter": {
+            "magnitude": 18,
+            "unit": "PT"
+          }
+        },
+        "fields": "marginTop,marginBottom,marginLeft,marginRight,marginHeader,marginFooter"
+      }
+    },
+    {
+      "deleteParagraphBullets": {
+        "range": {
+          "startIndex": 1,
+          "endIndex": 2756,
+          "tabId": "t.0"
+        }
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1,
+          "endIndex": 2756,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Calibri"
+          },
+          "fontSize": {
+            "magnitude": 11,
+            "unit": "PT"
+          },
+          "bold": false,
+          "italic": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0,
+                "green": 0,
+                "blue": 0
+              }
+            }
+          }
+        },
+        "fields": "weightedFontFamily,fontSize,bold,italic,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1,
+          "endIndex": 2756,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "alignment": "START",
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "indentStart": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "indentEnd": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "tabStops": [],
+          "keepWithNext": false,
+          "keepLinesTogether": true,
+          "pageBreakBefore": false
+        },
+        "fields": "alignment,lineSpacing,spaceAbove,spaceBelow,indentStart,indentEnd,indentFirstLine,tabStops,keepWithNext,keepLinesTogether,pageBreakBefore"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1,
+          "endIndex": 14,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "alignment": "CENTER",
+          "keepWithNext": true,
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "borderBottom": {
+            "color": {
+              "color": {
+                "rgbColor": {
+                  "red": 0,
+                  "green": 0,
+                  "blue": 0
+                }
+              }
+            },
+            "width": {
+              "magnitude": 0.5,
+              "unit": "PT"
+            },
+            "padding": {
+              "magnitude": 4,
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          }
+        },
+        "fields": "alignment,keepWithNext,spaceBelow,borderBottom"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1,
+          "endIndex": 14,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true,
+          "fontSize": {
+            "magnitude": 16,
+            "unit": "PT"
+          }
+        },
+        "fields": "bold,fontSize"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 15,
+          "endIndex": 75,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "alignment": "CENTER",
+          "keepWithNext": true,
+          "spaceBelow": {
+            "magnitude": 1,
+            "unit": "PT"
+          }
+        },
+        "fields": "alignment,keepWithNext,spaceBelow"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 15,
+          "endIndex": 75,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 76,
+          "endIndex": 120,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "alignment": "CENTER",
+          "keepWithNext": true,
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        },
+        "fields": "alignment,keepWithNext,spaceBelow"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 76,
+          "endIndex": 120,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 87,
+          "endIndex": 120,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "link": {
+            "url": "https://leesanghyeop-portfolio.vercel.app/"
+          }
+        },
+        "fields": "link"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 121,
+          "endIndex": 128,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "alignment": "CENTER",
+          "spaceAbove": {
+            "magnitude": 7,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "fields": "alignment,spaceAbove,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 121,
+          "endIndex": 128,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 385,
+          "endIndex": 413,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "alignment": "CENTER",
+          "spaceAbove": {
+            "magnitude": 7,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "fields": "alignment,spaceAbove,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 385,
+          "endIndex": 413,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 414,
+          "endIndex": 439,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceAbove,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 414,
+          "endIndex": 429,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 430,
+          "endIndex": 439,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 440,
+          "endIndex": 495,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceBelow": {
+            "magnitude": 1,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceBelow,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 487,
+          "endIndex": 495,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 496,
+          "endIndex": 511,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 697,
+          "endIndex": 707,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "alignment": "CENTER",
+          "spaceAbove": {
+            "magnitude": 7,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "fields": "alignment,spaceAbove,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 697,
+          "endIndex": 707,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 708,
+          "endIndex": 734,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceAbove,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 708,
+          "endIndex": 723,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 724,
+          "endIndex": 734,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 735,
+          "endIndex": 783,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceBelow": {
+            "magnitude": 1,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceBelow,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 735,
+          "endIndex": 763,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 764,
+          "endIndex": 783,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "createParagraphBullets": {
+        "range": {
+          "startIndex": 784,
+          "endIndex": 930,
+          "tabId": "t.0"
+        },
+        "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 784,
+          "endIndex": 930,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "indentStart": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": false
+        },
+        "fields": "indentStart,indentFirstLine,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "createParagraphBullets": {
+        "range": {
+          "startIndex": 931,
+          "endIndex": 1002,
+          "tabId": "t.0"
+        },
+        "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 931,
+          "endIndex": 1002,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "indentStart": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": false
+        },
+        "fields": "indentStart,indentFirstLine,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1003,
+          "endIndex": 1039,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceAbove,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1003,
+          "endIndex": 1026,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1027,
+          "endIndex": 1039,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1040,
+          "endIndex": 1112,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceBelow": {
+            "magnitude": 1,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceBelow,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1040,
+          "endIndex": 1092,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1093,
+          "endIndex": 1112,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "createParagraphBullets": {
+        "range": {
+          "startIndex": 1113,
+          "endIndex": 1281,
+          "tabId": "t.0"
+        },
+        "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1113,
+          "endIndex": 1281,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "indentStart": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": false
+        },
+        "fields": "indentStart,indentFirstLine,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "createParagraphBullets": {
+        "range": {
+          "startIndex": 1282,
+          "endIndex": 1412,
+          "tabId": "t.0"
+        },
+        "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1282,
+          "endIndex": 1412,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "indentStart": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": false
+        },
+        "fields": "indentStart,indentFirstLine,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "createParagraphBullets": {
+        "range": {
+          "startIndex": 1413,
+          "endIndex": 1496,
+          "tabId": "t.0"
+        },
+        "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1413,
+          "endIndex": 1496,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "indentStart": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": false
+        },
+        "fields": "indentStart,indentFirstLine,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1497,
+          "endIndex": 1562,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceAbove,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1497,
+          "endIndex": 1550,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1551,
+          "endIndex": 1562,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1563,
+          "endIndex": 1623,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceBelow": {
+            "magnitude": 1,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceBelow,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1563,
+          "endIndex": 1603,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1604,
+          "endIndex": 1623,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "createParagraphBullets": {
+        "range": {
+          "startIndex": 1624,
+          "endIndex": 1795,
+          "tabId": "t.0"
+        },
+        "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1624,
+          "endIndex": 1795,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "indentStart": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": false
+        },
+        "fields": "indentStart,indentFirstLine,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1796,
+          "endIndex": 1816,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "alignment": "CENTER",
+          "spaceAbove": {
+            "magnitude": 7,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "fields": "alignment,spaceAbove,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1796,
+          "endIndex": 1816,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1817,
+          "endIndex": 1853,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceAbove,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1817,
+          "endIndex": 1847,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1848,
+          "endIndex": 1853,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1854,
+          "endIndex": 1901,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceBelow": {
+            "magnitude": 1,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceBelow,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1854,
+          "endIndex": 1881,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 1882,
+          "endIndex": 1901,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "createParagraphBullets": {
+        "range": {
+          "startIndex": 1902,
+          "endIndex": 2065,
+          "tabId": "t.0"
+        },
+        "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 1902,
+          "endIndex": 2065,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "indentStart": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": false
+        },
+        "fields": "indentStart,indentFirstLine,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "createParagraphBullets": {
+        "range": {
+          "startIndex": 2066,
+          "endIndex": 2210,
+          "tabId": "t.0"
+        },
+        "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 2066,
+          "endIndex": 2210,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "indentStart": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": false
+        },
+        "fields": "indentStart,indentFirstLine,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 2211,
+          "endIndex": 2244,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceAbove,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 2211,
+          "endIndex": 2238,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 2239,
+          "endIndex": 2244,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 2245,
+          "endIndex": 2294,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "spaceBelow": {
+            "magnitude": 1,
+            "unit": "PT"
+          },
+          "keepWithNext": true,
+          "tabStops": [
+            {
+              "offset": {
+                "magnitude": 532.8,
+                "unit": "PT"
+              },
+              "alignment": "END"
+            }
+          ]
+        },
+        "fields": "spaceBelow,keepWithNext,tabStops"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 2245,
+          "endIndex": 2285,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 2286,
+          "endIndex": 2294,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          }
+        },
+        "fields": "fontSize"
+      }
+    },
+    {
+      "createParagraphBullets": {
+        "range": {
+          "startIndex": 2295,
+          "endIndex": 2457,
+          "tabId": "t.0"
+        },
+        "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 2295,
+          "endIndex": 2457,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "indentStart": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "indentFirstLine": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": false
+        },
+        "fields": "indentStart,indentFirstLine,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "range": {
+          "startIndex": 2458,
+          "endIndex": 2478,
+          "tabId": "t.0"
+        },
+        "paragraphStyle": {
+          "alignment": "CENTER",
+          "spaceAbove": {
+            "magnitude": 7,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 2,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "fields": "alignment,spaceAbove,spaceBelow,keepWithNext"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 2458,
+          "endIndex": 2478,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 2479,
+          "endIndex": 2485,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 2567,
+          "endIndex": 2577,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "range": {
+          "startIndex": 2660,
+          "endIndex": 2669,
+          "tabId": "t.0"
+        },
+        "textStyle": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    }
+  ]
+}

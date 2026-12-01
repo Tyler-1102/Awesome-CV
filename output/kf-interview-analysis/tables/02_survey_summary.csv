@@ -1,0 +1,16 @@
+﻿지표,값,분모
+respondents,5000,5000
+unique_respondent_ids,5000,5000
+awareness_n,2495,5000
+awareness_pct,49.9,5000
+importance_n,3773,5000
+importance_pct,75.46000000000001,5000
+post_awareness_n,2700,5000
+post_awareness_pct,54.0,5000
+unaware_but_important_n,1798,5000
+unaware_but_important_pct,35.96,5000
+post_gained_n,778,5000
+post_lost_n,573,5000
+purpose_agree_pct,73.7,5000
+future_role_growth_pct,66.44,5000
+weights_available,False,5000

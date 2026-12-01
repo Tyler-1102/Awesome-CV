@@ -1,0 +1,70 @@
+--- a
++++ b
+@@ -1,33 +1,35 @@
+-Firstname Lastname
+-Home or Campus Street Address • City, State Zip • youremail@college.harvard.edu • phone number
+-Education
+-Harvard UniversityCambridge, MA
+-Degree, Concentration. GPA [Note: GPA is Optional] Graduation Date Thesis [Note: Optional]
+-Relevant Coursework: [Note: Optional. Awards and honors can also be listed here.]
+-Study Abroad [Note: If Applicable]City, Country
+-Study abroad coursework in .Month Year – Month Year
+-High School NameCity, State
+-[Note: May include GPA, SAT/ACT scores, or academic honors an employer may want to know] Graduation Date
++Sanghyeop Lee
++Yongin, South Korea • hyeop7285@gmail.com • +82 10-9927-7285
++Summary
++Psychology graduate and HRM Expert certificate holder with over two years of operations experience. Brings accurate record keeping, supplier coordination, and event support, supported by Korean labor-law study and the NOTAV HR technology project.
++Education and Qualifications
++Ajou UniversitySuwon, South Korea
++Bachelor’s Degree in Psychology; GPA 3.55/4.50Mar 2018 – Feb 2021
++Certifications: HRM Expert, Korea Certified Public Labor Attorneys Association (Jul 2026); ADsP (Mar 2023)
++Korean labor-law studies: Certified Public Labor Attorney examination preparation, Sep 2024 – May 2025.
+ Experience
+- OrganizationCity, State
+-Position Title Month Year – Month Year
+-Beginning with your most recent position, describe your experience, skills, and resulting outcomes in bullet form.
+-Begin each line with an action verb and include details that will help the reader understand your accomplishments, skills, knowledge, abilities, or achievements.
+-Quantify where possible.
+-Do not use personal pronouns; each line should be a phrase rather than a full sentence.
+-OrganizationCity, State
+-Position TitleMonth Year – Month Year
+-With your next-most recent position, describe your experience, skills, and resulting outcomes in bullet form.
+-Begin each line with an action verb and include details that will help the reader understand your accomplishments, skills, knowledge, abilities, or achievements.
+-Quantify where possible.
+-Do not use personal pronouns; each line should be a phrase rather than a full sentence.
+-Leadership & Activities
+-OrganizationCity, State
+-Role Month Year – Month Year
+-This section can be formatted similarly to the Experience section, or you can omit descriptions for activities.
+-If this section is more relevant to the opportunity you are applying for, consider moving this above your Experience section.
+-Skills & Interests [Note: Optional]
+-Technical: List computer software and programming languages and your level of fluency
+-Language: List foreign languages and your level of fluency
+-Laboratory: List scientific / research lab techniques or tools [If Applicable]
+-Interests: List activities you enjoy that may spark interview conversation
++Gongteo EnglishYongin, South Korea
++Part-time English InstructorDec 2023 – Sep 2024
++Maintained attendance, progress, and assessment records for approximately 30 students in Excel and the academy system; provided individual feedback and shared progress with parents.
++Organized monthly academy events and checked textbook inventory weekly, keeping stock records current.
++Semi Industry Co., Ltd.Hwaseong, South Korea
++Production Staff — Materials and Shipment OperationsMar 2021 – Apr 2023
++Coordinated material orders and delivery dates with two suppliers and internal teams; maintained purchasing, receiving, and inventory records and checked deliveries against delivery notes.
++Resolved an urgent shortage by coordinating supplier delivery within one business day instead of four and aligning production priorities, helping prevent a production stoppage.
++Korea Institute of Science and Technology InformationDaejeon, South Korea
++Data Curation Assistant — Temporary RoleSep 2020 – Dec 2020
++Processed text from approximately 1,100 research papers and curated R&D report data; checked all assigned records for missing data, inconsistent institution names, and formatting errors.
++HR Project Experience
++NOTAV Labor Management ServiceSSAFY
++Two-person Training ProjectNov 2025 – Dec 2025
++Developed employment, scheduling, attendance, estimated-pay, and entitlement workflows for part-time workers, translating labor-law research into structured rules across six areas.
++Connected employment terms with five attendance categories so recorded changes updated estimated wages and entitlement results.
++Built 21 automated tests covering weekly holiday pay, annual leave, severance pay, and working hours; kept weekly holiday-pay rules separate to support revisions.
++Leadership and Activities
++Psychology Research Study Group, Ajou UniversitySuwon, South Korea
++Member and Vice PresidentMar 2018 – Dec 2019
++Organized seminars, new-member orientation, alumni discussions, and a two-month foreign-language study group with four peers.
++Skills and Languages
++Tools: Excel (record management), Word, PowerPoint, in-house ERP, Python, Notion, Jira
++Languages: Korean (native); English: TOEIC 940 (Dec 2024), OPIc Intermediate High (Oct 2026)
++Training: SSAFY Python/AI track, 1,628 hours (Jul 2025 – Jun 2026); SSAFY Excellence Award (May 2026)

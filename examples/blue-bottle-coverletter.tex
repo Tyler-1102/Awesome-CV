@@ -1,0 +1,50 @@
+%!TEX TS-program = lualatex
+%!TEX encoding = UTF-8 Unicode
+
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=2cm, top=1.5cm, right=2cm, bottom=2cm, footskip=.6cm}
+
+\input{blue-bottle-resume/style.tex}
+\input{blue-bottle-resume/contact.tex}
+
+\hypersetup{
+  pdftitle={Sanghyeop Lee - Blue Bottle Coffee Korea - Cover Letter},
+  pdfauthor={Sanghyeop Lee},
+  pdfsubject={Application for Supply Chain Team Intern (6-month Contract)}
+}
+
+\recipient{Supply Chain Hiring Team}{Blue Bottle Coffee Korea}
+\letterdate{September 14, 2026}
+\lettertitle{Application for Supply Chain Team Intern (6-month Contract)}
+\letteropening{Dear Blue Bottle Coffee Korea Hiring Team,}
+\letterclosing{Sincerely,}
+
+% A compact recipient block keeps the letter separate from the contact header.
+\makeatletter
+\renewcommand*{\makelettertitle}{%
+  \par\vspace{7mm}
+  \noindent\recipienttitlestyle{\@recipientname}\hfill\letterdatestyle{\@letterdate}\par
+  \vspace{1mm}
+  \noindent\recipientaddressstyle{\@recipientaddress}\par
+  \vspace{7mm}
+  \noindent{\fontsize{11pt}{14pt}\bodyfont\bfseries\color{darktext}\@lettertitle}\par
+  \vspace{4mm}
+  \noindent\lettertextstyle\@letteropening\par
+  \vspace{3mm}
+}
+\makeatother
+
+\begin{document}
+\makecvheader[C]\par
+\makelettertitle
+
+\begin{cvletter}
+I am applying for the Supply Chain Team Intern position at Blue Bottle Coffee Korea. With over two years of experience supporting purchasing, inventory control, and shipment preparation in manufacturing, I want to extend my experience to supply chain operations serving cafes, e-commerce, and packaged goods channels. I am drawn to the connection between reliable daily operations and a consistent customer experience: accurate records, timely purchasing, and coordinated deliveries help each location have what it needs to serve customers.
+
+At Semi Industry, I prepared approved purchase orders, checked received quantities against delivery notes, and coordinated with suppliers, production management, and the logistics team. When repeated production requirements indicated that a material could run out, I confirmed upcoming demand, reported the risk, and helped coordinate an approved urgent purchase, supplier delivery, and temporary storage. The material arrived before stock was exhausted, allowing production to continue without interruption. This experience taught me to verify the facts, communicate a clear need, and follow an issue through to completion.
+
+I also bring experience working carefully with operational records. I used an in-house ERP system to review daily production plans and print labels, maintained textbook and book inventory records in Excel at an English academy, and checked research data for omissions and inconsistencies at KISTI. More recently, I completed Python/AI training at SSAFY and worked on four team projects. I would bring this combination of practical operations experience and data skills to order processing, purchasing support, and logistics coordination while learning Blue Bottle's systems and channel requirements. Thank you for considering my application.
+\end{cvletter}
+
+\makeletterclosing
+\end{document}

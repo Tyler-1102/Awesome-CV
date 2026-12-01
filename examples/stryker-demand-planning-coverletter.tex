@@ -1,0 +1,70 @@
+%!TEX TS-program = lualatex
+%!TEX encoding = UTF-8 Unicode
+% Target: Stryker R571579, Demand Planning Analyst, East Asia.
+% Evidence: Stryker resume and existing AWS / Blue Bottle cover letters.
+
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=2cm, top=1.5cm, right=2cm, bottom=2cm, footskip=.6cm}
+
+\definecolor{awesome}{HTML}{24516A}
+\definecolor{text}{HTML}{303840}
+\definecolor{graytext}{HTML}{4E5963}
+\definecolor{lighttext}{HTML}{67727B}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\renewcommand*{\headerpositionstyle}[1]{{\fontsize{9pt}{11pt}\bodyfont\scshape\color{awesome} #1}}
+\renewcommand*{\headeraddressstyle}[1]{{\fontsize{9pt}{11pt}\headerfont\color{graytext} #1}}
+\renewcommand*{\headersocialstyle}[1]{{\fontsize{8.5pt}{11pt}\headerfont\color{text} #1}}
+\renewcommand*{\lettertextstyle}{\fontsize{11pt}{16pt}\bodyfont\upshape\color{text}}
+\renewenvironment{cvletter}{\lettertextstyle\raggedright}{}
+
+\name{Sanghyeop}{Lee}
+\position{Supply Chain Operations{\enskip\cdotp\enskip}Data Analysis \& Reporting}
+\address{Yongin, Republic of Korea}
+\mobile{(+82) 10-9927-7285}
+\email{hyeop7285@gmail.com}
+
+\hypersetup{
+  pdftitle={Sanghyeop Lee - Stryker - Demand Planning Cover Letter},
+  pdfauthor={Sanghyeop Lee},
+  pdfsubject={Demand Planning Analyst, East Asia - R571579}
+}
+
+\recipient{Demand Planning Hiring Team}{Stryker Korea}
+\letterdate{September 15, 2026}
+\lettertitle{Application for Demand Planning Analyst, East Asia (R571579)}
+\letteropening{Dear Stryker Hiring Team,}
+\letterclosing{Sincerely,}
+
+\makeatletter
+\renewcommand*{\makelettertitle}{%
+  \par\vspace{7mm}
+  \noindent\recipienttitlestyle{\@recipientname}\hfill\letterdatestyle{\@letterdate}\par
+  \vspace{1mm}
+  \noindent\recipientaddressstyle{\@recipientaddress}\par
+  \vspace{7mm}
+  \noindent{\fontsize{11pt}{14pt}\bodyfont\bfseries\color{darktext}\@lettertitle}\par
+  \vspace{4mm}
+  \noindent\lettertextstyle\@letteropening\par
+  \vspace{3mm}
+}
+\makeatother
+
+\begin{document}
+\makecvheader[C]\par
+\makelettertitle
+
+\begin{cvletter}
+I am applying for the Demand Planning Analyst, East Asia position at Stryker. Over two years in manufacturing operations taught me to connect upcoming production requirements with available stock and supplier lead times. I am interested in bringing that practical understanding to Stryker's Korea demand planning activities, where accurate information and timely coordination support the availability of products used in patient care.
+
+At Semi Industry, repeated production requirements alerted me to a potential material shortage. I confirmed upcoming needs, reported the risk with current inventory information, and helped coordinate an approved urgent purchase, supplier delivery, and temporary storage. The material arrived before stock was exhausted, allowing production to continue without interruption. This experience taught me to verify a risk against operational facts, communicate it clearly, and follow it through to resolution.
+
+I also bring experience making data accurate and useful to others. At KISTI, I processed text from approximately 1,100 scientific papers and checked research data for omissions and inconsistencies. In an AI and big-data competition, I created a shared Notion log of model changes, results, and files so teammates could compare experiments and build on previous work. These experiences would inform how I validate planning data, prepare review materials, and maintain clear documentation at Stryker.
+
+For this maternity-cover assignment, I would focus on learning your existing systems and monthly routines quickly, preparing accurate reports on schedule, and keeping open issues and handover notes up to date. I would welcome the opportunity to discuss how my operations experience and data skills could support your demand planning team. Thank you for your consideration.
+\end{cvletter}
+
+\makeletterclosing
+\end{document}

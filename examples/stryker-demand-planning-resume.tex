@@ -1,0 +1,136 @@
+%!TEX TS-program = lualatex
+%!TEX encoding = UTF-8 Unicode
+% Target: Stryker R571579, Demand Planning Analyst, East Asia.
+% Evidence: existing AWS, Blue Bottle, Access World and Savino resume sources.
+% Pivot Tables: user confirmed prior learning, with no workplace use (2026-09-15).
+% LinkedIn omitted because existing resume versions contain conflicting handles.
+
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=1.6cm, top=1.2cm, right=1.6cm, bottom=1.35cm, footskip=.5cm}
+
+\definecolor{awesome}{HTML}{24516A}
+\definecolor{text}{HTML}{303840}
+\definecolor{graytext}{HTML}{4E5963}
+\definecolor{lighttext}{HTML}{67727B}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\renewcommand*{\headerpositionstyle}[1]{{\fontsize{9pt}{11pt}\bodyfont\scshape\color{awesome} #1}}
+\renewcommand*{\headeraddressstyle}[1]{{\fontsize{9pt}{11pt}\headerfont\color{graytext} #1}}
+\renewcommand*{\headersocialstyle}[1]{{\fontsize{8.5pt}{11pt}\headerfont\color{text} #1}}
+\renewcommand*{\sectionstyleface}[1]{{\fontsize{13pt}{16pt}\bodyfont\bfseries #1}}
+\renewcommand*{\paragraphstyle}{\fontsize{10pt}{13pt}\bodyfont\upshape\color{text}\raggedright}
+\renewcommand*{\descriptionstyle}[1]{{\fontsize{10pt}{13pt}\bodyfont\upshape\color{text} #1}}
+\renewcommand*{\entrypositionstyle}[1]{{\fontsize{8.7pt}{11pt}\bodyfont\scshape\color{graytext} #1}}
+\renewcommand*{\entrydatestyle}[1]{{\fontsize{8.7pt}{11pt}\bodyfont\upshape\color{graytext} #1}}
+\renewcommand*{\entrylocationstyle}[1]{{\fontsize{9pt}{11pt}\bodyfont\upshape\color{awesome} #1}}
+\renewcommand*{\skilltypestyle}[1]{{\fontsize{9.5pt}{12pt}\bodyfont\bfseries\color{darktext} #1}}
+\renewcommand*{\skillsetstyle}[1]{{\fontsize{9.5pt}{12pt}\bodyfont\color{text} #1}}
+\renewenvironment{cvitems}{%
+  \vspace{-4mm}
+  \begin{flushleft}
+  \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
+    \setlength{\parskip}{0pt}
+    \renewcommand{\labelitemi}{\bullet}
+    \raggedright
+}{%
+  \end{itemize}
+  \end{flushleft}
+  \vspace{1mm}
+}
+
+\name{Sanghyeop}{Lee}
+\position{Supply Chain Operations{\enskip\cdotp\enskip}Data Analysis \& Reporting}
+\address{Yongin, Republic of Korea}
+\mobile{(+82) 10-9927-7285}
+\email{hyeop7285@gmail.com}
+
+\hypersetup{
+  pdftitle={Sanghyeop Lee - Stryker - Demand Planning Analyst Resume},
+  pdfauthor={Sanghyeop Lee},
+  pdfsubject={Demand Planning Analyst, East Asia - R571579}
+}
+
+\begin{document}
+\makecvheader[C]
+
+\cvsection{Professional Summary}
+
+\begin{cvparagraph}
+Supply chain operations professional with over two years of manufacturing experience in inventory control, purchasing support, and materials coordination. Combines shortage prevention and data validation experience with Python training and dashboard development. Seeking to support demand planning through accurate data, clear reporting, and coordination across teams.
+\end{cvparagraph}
+
+\cvsection{Relevant Experience}
+\begin{cventries}
+  \cventry
+    {Production Assistant - Inventory, Materials \& Shipment Operations}
+    {Semi Industry}
+    {South Korea}
+    {Mar. 2021 - Apr. 2023}
+    {
+      \begin{cvitems}
+        \item {Flagged an impending material shortage by reviewing upcoming production requirements; coordinated an approved urgent purchase and supplier delivery, helping prevent production downtime.}
+        \item {Checked physical inventory two to three times per week for 20+ paper-core specifications and packaging materials; investigated discrepancies and reported stock levels and replenishment needs to the supervisor.}
+        \item {Prepared approved purchase orders, coordinated a key supplier's 2-4 day lead time, and verified received quantities against delivery notes before forwarding records to management.}
+        \item {Reviewed daily production plans in an in-house ERP system and coordinated shipment priorities and urgent dispatches with production management and the logistics team.}
+      \end{cvitems}
+    }
+  \cventry
+    {Data Curation Assistant}
+    {Korea Institute of Science \& Technology Information (KISTI)}
+    {Daejeon, South Korea}
+    {Sep. 2020 - Dec. 2020}
+    {
+      \begin{cvitems}
+        \item {Processed text from approximately 1,100 scientific papers and curated national R\&D report data; checked for omissions, inconsistent institution names, and formatting errors to maintain accurate, traceable records.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Additional Experience}
+\begin{cventries}
+  \cventry
+    {Part-time English Instructor}
+    {Gongteo English}
+    {South Korea}
+    {Dec. 2023 - Sep. 2024}
+    {
+      \begin{cvitems}
+        \item {Maintained Excel records for textbook inventory, student attendance, and assessments while teaching approximately 30 students.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Education \& Analytical Training}
+\begin{cventries}
+  \cventry
+    {Python/AI Track, 14th Cohort}
+    {Samsung Software Academy for Youth (SSAFY)}
+    {South Korea}
+    {Jul. 2025 - Jun. 2026}
+    {
+      \begin{cvitems}
+        \item {Completed 1,628 hours of Python/AI training and four team projects, collecting and organizing data and building dashboards and operational metrics.}
+        \item {Used Jira and Notion to track tasks, document changes, and prepare handovers; delivered final presentations for three projects and received an SSAFY Excellence Award from Samsung Electronics.}
+      \end{cvitems}
+    }
+  \cventry
+    {Bachelor of Arts in Psychology}
+    {Ajou University}
+    {Suwon, South Korea}
+    {Mar. 2018 - Feb. 2021}
+    {}
+\end{cventries}
+
+\cvsection{Skills \& Languages}
+\begin{cvskills}
+  \cvskill{Excel}{Inventory and assessment record maintenance; foundational knowledge of Pivot Tables}
+  \cvskill{Data \& Systems}{Python (data processing and analysis), in-house ERP, PowerPoint, Jira, Notion}
+  \cvskill{Operations}{Inventory discrepancy investigation, replenishment support, supplier coordination, data validation}
+  \cvskill{Languages}{Korean (native); English: TOEIC 940 (Dec. 2024), OPIc IM3 (Mar. 2026)}
+  \cvskill{Certification}{Advanced Data Analytics Semi-Professional (ADsP), Mar. 2023}
+\end{cvskills}
+
+\end{document}

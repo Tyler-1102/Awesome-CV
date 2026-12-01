@@ -1,0 +1,164 @@
+[
+  {
+    "path": "[Content_Types].xml",
+    "bytes": 2362,
+    "sha256": "2312585784b6452f0860b1fc079a33a2a5c9d9af4e742464edc2e86ff92d45c5",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "_rels/.rels",
+    "bytes": 737,
+    "sha256": "c30fe099dbcfed4ecc4ae544ccf82f432c8d3bb665e2a301df283738b196d803",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "word/document.xml",
+    "bytes": 46120,
+    "sha256": "d882a0e8e825db1dae3440cab580052eea2897852325db130ba6b616e7a4c37b",
+    "classification": "editable"
+  },
+  {
+    "path": "word/_rels/document.xml.rels",
+    "bytes": 1964,
+    "sha256": "c2aa196a67817c31824b90dc4aa81c7929d3a71dfc5b0a17f38f5da8c2443100",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "word/footnotes.xml",
+    "bytes": 3018,
+    "sha256": "4ffcb9e085ad4393e489f6631fd477e6571b8be780664096d9eff48559802567",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "word/endnotes.xml",
+    "bytes": 3012,
+    "sha256": "d947630868a83bfab00df90ea11255ff2e68178c58ed461c079f701d52f6c08e",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "word/theme/theme1.xml",
+    "bytes": 8391,
+    "sha256": "528355fa158defe686071a1587973c41cdba3057256df13b2f270f0d8f1896fc",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "word/settings.xml",
+    "bytes": 4193,
+    "sha256": "d437d5dbb4dce90308e53a5f4dda9e5e73286bf766ca70775822c0c414b3896f",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/item1.xml",
+    "bytes": 219,
+    "sha256": "5efcaf9ad70d9c29f406ee438f8f428b021a881d2c5afff0e53b00b1f67ae51e",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/itemProps1.xml",
+    "bytes": 335,
+    "sha256": "d13c7db0d7dfa443f9a351d4e213e7ae687c09dc33b4024b8dda8f0196bed95d",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/item2.xml",
+    "bytes": 128,
+    "sha256": "fa2fe0496782615cb38c496727e134e55c188321fe32e16345f019e7eef27288",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/itemProps2.xml",
+    "bytes": 339,
+    "sha256": "9792a6aeb3e88ed66dacb3f651ee3d9de186c709f455f85d8f8c4dbfe50ebbe1",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/item3.xml",
+    "bytes": 807,
+    "sha256": "83ef50725719341b0375af0ceb9eec179afe8d571b024c3e2a104f59a19dba67",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/itemProps3.xml",
+    "bytes": 547,
+    "sha256": "c221cab0c629e9d092e346bc60268a78073d8479860e6d9cfccda58a593e5c14",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/item4.xml",
+    "bytes": 16041,
+    "sha256": "f2d8a82ceb9a55e4c5502c00042fadf7aaa8e21c214cb8f14497d91727338d70",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/itemProps4.xml",
+    "bytes": 1149,
+    "sha256": "938f030b56d9422d87a0bcc62471cab64eb123735ef84f2371dfe3dcfd588cb7",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "word/numbering.xml",
+    "bytes": 5457,
+    "sha256": "bb54195a518c06ad7ba3172345d22b3b2467eab4da053bf531e32d08909ba823",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "word/styles.xml",
+    "bytes": 32343,
+    "sha256": "8af660b1840279c5fa5bfe073baca6af1d88471c195ac5381f12a75beb855cdb",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "word/webSettings.xml",
+    "bytes": 1060,
+    "sha256": "246ca94e5cbe02df81802f83f143f829966fdef93bc242fa568e1de2497ecdea",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "word/fontTable.xml",
+    "bytes": 2280,
+    "sha256": "1b6f39f1966ae220441ecdd7d29e26d9bdf2f35e46520402585d3a5dbc053dce",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "docProps/core.xml",
+    "bytes": 725,
+    "sha256": "deeb6686427a0847db30ab67b2495726269e75734f0cf61a8cecbfef6af99bb5",
+    "classification": "editable"
+  },
+  {
+    "path": "docProps/app.xml",
+    "bytes": 1355,
+    "sha256": "2892f64e62102d25f0532bdd01e6a84c0a7519a1f0f99fc9def9f6f8fcad4500",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "docProps/custom.xml",
+    "bytes": 665,
+    "sha256": "3e080a3b54341fba43682f129c195a63b3c6f1506ed64a0e4aa94b808c66ad2b",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/_rels/item1.xml.rels",
+    "bytes": 296,
+    "sha256": "80482f86e196171d66001e0e74d1900408a3aaf2463e54005d251b5f2db9a0b0",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/_rels/item2.xml.rels",
+    "bytes": 296,
+    "sha256": "2a6aee4c8a9714223a3568077411a0c82d11b484b1c9ab93a19d50b99c57baa5",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/_rels/item3.xml.rels",
+    "bytes": 296,
+    "sha256": "3aa4054f7f463c6d441102c960783aa7f937d6945a0a885b624a66aafaeedb6c",
+    "classification": "preserve-only"
+  },
+  {
+    "path": "customXml/_rels/item4.xml.rels",
+    "bytes": 296,
+    "sha256": "3c0d4d955517fe8112c945b1e56f63d5bef3c0005ccb627e40acda432e1cdc1d",
+    "classification": "preserve-only"
+  }
+]

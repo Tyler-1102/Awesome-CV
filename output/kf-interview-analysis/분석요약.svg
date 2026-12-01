@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1400" viewBox="0 0 1600 1400">
+<style>text{font-family:"Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#17324d} .muted{fill:#5c6e80}</style>
+<rect width="1600" height="1400" fill="#f2f5f8"/>
+<text x="65" y="78" font-size="44" font-weight="700">KF 공개데이터에서 확인한 네 가지 관찰</text>
+<text x="65" y="121" font-size="23" fill="#5c6e80" style="fill:#5c6e80">국제교류·공공외교 사업 면접 준비   ·   2026.11.04 수집</text>
+<rect x="50" y="160" width="735" height="520" rx="18" fill="white"/>
+<rect x="810" y="160" width="740" height="520" rx="18" fill="white"/>
+<rect x="50" y="705" width="735" height="540" rx="18" fill="white"/>
+<rect x="810" y="705" width="740" height="540" rx="18" fill="white"/>
+<text x="80" y="209" font-size="28" font-weight="700">01  공감과 인지 사이의 간격</text>
+<text x="80" y="248" font-size="20" fill="#5c6e80" style="fill:#5c6e80">2024년 조사 응답자 5,000명 · 비가중 비율</text>
+<text x="80" y="294" font-size="22">중요하다고 응답</text>
+<rect x="80" y="308" width="550" height="25" rx="5" fill="#eef2f5"/>
+<rect x="80" y="308" width="415.0300000000001" height="25" rx="5" fill="#17324d"/>
+<text x="720" y="330" font-size="27" fill="#17324d" style="fill:#17324d" font-weight="700" text-anchor="end">75.5%</text>
+<text x="80" y="388" font-size="22">알고 있다고 응답</text>
+<rect x="80" y="402" width="550" height="25" rx="5" fill="#eef2f5"/>
+<rect x="80" y="402" width="274.45" height="25" rx="5" fill="#158c8a"/>
+<text x="720" y="424" font-size="27" fill="#158c8a" style="fill:#158c8a" font-weight="700" text-anchor="end">49.9%</text>
+<text x="80" y="482" font-size="22">잘 모르지만 중요성 동의</text>
+<rect x="80" y="496" width="550" height="25" rx="5" fill="#eef2f5"/>
+<rect x="80" y="496" width="197.78" height="25" rx="5" fill="#df8b42"/>
+<text x="720" y="518" font-size="27" fill="#df8b42" style="fill:#df8b42" font-weight="700" text-anchor="end">36.0%</text>
+<text x="80" y="603" font-size="19" fill="#5c6e80" style="fill:#5c6e80">세 번째 항목은 같은 응답자의 두 문항을 교차집계.</text>
+<text x="80" y="635" font-size="19" fill="#5c6e80" style="fill:#5c6e80">비율 차이를 그대로 참여 의향으로 해석하지 않음.</text>
+<text x="840" y="209" font-size="28" font-weight="700">02  온라인 한국학의 연결 범위</text>
+<text x="840" y="248" font-size="20" fill="#5c6e80" style="fill:#5c6e80">글로벌 e-스쿨 · 강의 기록과 수신대학명 종수</text>
+<line x1="900" y1="545.0" x2="1455" y2="545.0" stroke="#dfe6ed" stroke-width="1"/>
+<text x="888" y="552.0" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">0</text>
+<line x1="900" y1="487.5" x2="1455" y2="487.5" stroke="#dfe6ed" stroke-width="1"/>
+<text x="888" y="494.5" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">200</text>
+<line x1="900" y1="430.0" x2="1455" y2="430.0" stroke="#dfe6ed" stroke-width="1"/>
+<text x="888" y="437.0" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">400</text>
+<line x1="900" y1="372.5" x2="1455" y2="372.5" stroke="#dfe6ed" stroke-width="1"/>
+<text x="888" y="379.5" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">600</text>
+<line x1="900" y1="315.0" x2="1455" y2="315.0" stroke="#dfe6ed" stroke-width="1"/>
+<text x="888" y="322.0" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">800</text>
+<text x="900.0" y="579" font-size="18" text-anchor="middle">2019</text>
+<text x="992.5" y="579" font-size="18" text-anchor="middle">2020</text>
+<text x="1085.0" y="579" font-size="18" text-anchor="middle">2021</text>
+<text x="1177.5" y="579" font-size="18" text-anchor="middle">2022</text>
+<text x="1270.0" y="579" font-size="18" text-anchor="middle">2023</text>
+<text x="1362.5" y="579" font-size="18" text-anchor="middle">2024</text>
+<text x="1455.0" y="579" font-size="18" text-anchor="middle">2025</text>
+<polyline points="900.0,464.5 992.5,448.1125 1085.0,384.2875 1177.5,354.3875 1270.0,348.0625 1362.5,371.0625 1455.0,387.45" fill="none" stroke="#17324d" stroke-width="4"/>
+<circle cx="900.0" cy="464.5" r="5" fill="#17324d"/>
+<circle cx="992.5" cy="448.1125" r="5" fill="#17324d"/>
+<circle cx="1085.0" cy="384.2875" r="5" fill="#17324d"/>
+<circle cx="1177.5" cy="354.3875" r="5" fill="#17324d"/>
+<circle cx="1270.0" cy="348.0625" r="5" fill="#17324d"/>
+<circle cx="1362.5" cy="371.0625" r="5" fill="#17324d"/>
+<circle cx="1455.0" cy="387.45" r="5" fill="#17324d"/>
+<text x="1467.0" y="394.45" font-size="22" fill="#17324d" style="fill:#17324d" font-weight="700">548</text>
+<polyline points="900.0,516.825 992.5,512.8 1085.0,501.3 1177.5,496.7 1270.0,497.85 1362.5,492.3875 1455.0,493.5375" fill="none" stroke="#158c8a" stroke-width="4"/>
+<circle cx="900.0" cy="516.825" r="5" fill="#158c8a"/>
+<circle cx="992.5" cy="512.8" r="5" fill="#158c8a"/>
+<circle cx="1085.0" cy="501.3" r="5" fill="#158c8a"/>
+<circle cx="1177.5" cy="496.7" r="5" fill="#158c8a"/>
+<circle cx="1270.0" cy="497.85" r="5" fill="#158c8a"/>
+<circle cx="1362.5" cy="492.3875" r="5" fill="#158c8a"/>
+<circle cx="1455.0" cy="493.5375" r="5" fill="#158c8a"/>
+<text x="1467.0" y="500.5375" font-size="22" fill="#158c8a" style="fill:#158c8a" font-weight="700">179</text>
+<text x="900" y="290" font-size="19" fill="#17324d" style="fill:#17324d">● 강의 기록 수</text>
+<text x="1130" y="290" font-size="19" fill="#158c8a" style="fill:#158c8a">● 수신대학명 종수</text>
+<text x="840" y="614" font-size="18" fill="#5c6e80" style="fill:#5c6e80">2025년 동일 표시행 43개 포함. 학기·회차 정보 없음.</text>
+<text x="840" y="644" font-size="18" fill="#5c6e80" style="fill:#5c6e80">기록 수는 수강생 수나 학습 성취도를 뜻하지 않음.</text>
+<text x="80" y="756" font-size="28" font-weight="700">03  인적교류의 서로 다른 추이</text>
+<text x="80" y="796" font-size="18" fill="#5c6e80" style="fill:#5c6e80">국가별 연도 열의 원자료 합계 · 집계 단위 추가 확인 필요</text>
+<text x="140" y="842" font-size="19" fill="#17324d" style="fill:#17324d">● 유력인사초청</text>
+<text x="383" y="842" font-size="19" fill="#df8b42" style="fill:#df8b42">● 차세대지도자교류</text>
+<line x1="145" y1="1119.0" x2="670" y2="1119.0" stroke="#dfe6ed" stroke-width="1"/>
+<text x="133" y="1126.0" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">0</text>
+<line x1="145" y1="1057.75" x2="670" y2="1057.75" stroke="#dfe6ed" stroke-width="1"/>
+<text x="133" y="1064.75" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">60</text>
+<line x1="145" y1="996.5" x2="670" y2="996.5" stroke="#dfe6ed" stroke-width="1"/>
+<text x="133" y="1003.5" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">120</text>
+<line x1="145" y1="935.25" x2="670" y2="935.25" stroke="#dfe6ed" stroke-width="1"/>
+<text x="133" y="942.25" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">180</text>
+<line x1="145" y1="874.0" x2="670" y2="874.0" stroke="#dfe6ed" stroke-width="1"/>
+<text x="133" y="881.0" font-size="17" fill="#748495" style="fill:#748495" text-anchor="end">240</text>
+<text x="145.0" y="1153" font-size="18" text-anchor="middle">2019</text>
+<text x="232.5" y="1153" font-size="18" text-anchor="middle">2020</text>
+<text x="320.0" y="1153" font-size="18" text-anchor="middle">2021</text>
+<text x="407.5" y="1153" font-size="18" text-anchor="middle">2022</text>
+<text x="495.0" y="1153" font-size="18" text-anchor="middle">2023</text>
+<text x="582.5" y="1153" font-size="18" text-anchor="middle">2024</text>
+<text x="670.0" y="1153" font-size="18" text-anchor="middle">2025</text>
+<polyline points="145.0,996.5 232.5,1111.8541666666667 320.0,1102.6666666666667 407.5,1060.8125 495.0,1004.6666666666666 582.5,1062.8541666666667 670.0,1084.2916666666667" fill="none" stroke="#17324d" stroke-width="4"/>
+<circle cx="145.0" cy="996.5" r="5" fill="#17324d"/>
+<circle cx="232.5" cy="1111.8541666666667" r="5" fill="#17324d"/>
+<circle cx="320.0" cy="1102.6666666666667" r="5" fill="#17324d"/>
+<circle cx="407.5" cy="1060.8125" r="5" fill="#17324d"/>
+<circle cx="495.0" cy="1004.6666666666666" r="5" fill="#17324d"/>
+<circle cx="582.5" cy="1062.8541666666667" r="5" fill="#17324d"/>
+<circle cx="670.0" cy="1084.2916666666667" r="5" fill="#17324d"/>
+<text x="682.0" y="1091.2916666666667" font-size="22" fill="#17324d" style="fill:#17324d" font-weight="700">34</text>
+<polyline points="145.0,1009.7708333333334 232.5,1077.1458333333333 320.0,1109.8125 407.5,1097.5625 495.0,975.0625 582.5,957.7083333333334 670.0,910.75" fill="none" stroke="#df8b42" stroke-width="4"/>
+<circle cx="145.0" cy="1009.7708333333334" r="5" fill="#df8b42"/>
+<circle cx="232.5" cy="1077.1458333333333" r="5" fill="#df8b42"/>
+<circle cx="320.0" cy="1109.8125" r="5" fill="#df8b42"/>
+<circle cx="407.5" cy="1097.5625" r="5" fill="#df8b42"/>
+<circle cx="495.0" cy="975.0625" r="5" fill="#df8b42"/>
+<circle cx="582.5" cy="957.7083333333334" r="5" fill="#df8b42"/>
+<circle cx="670.0" cy="910.75" r="5" fill="#df8b42"/>
+<text x="682.0" y="917.75" font-size="22" fill="#df8b42" style="fill:#df8b42" font-weight="700">204</text>
+<text x="80" y="1190" font-size="18" fill="#5c6e80" style="fill:#5c6e80">2025년 차세대 합계 204 중 대한민국 항목 53 포함.</text>
+<text x="80" y="1220" font-size="17" fill="#5c6e80" style="fill:#5c6e80">대한민국 제외 합계는 151. 고유 해외 인원으로 단정하지 않음.</text>
+<text x="840" y="756" font-size="28" font-weight="700">04  국가별 한국학 교육 단계의 구성</text>
+<text x="840" y="796" font-size="19" fill="#5c6e80" style="fill:#5c6e80">2025년 말 기준 운영현황 목록 · 해당 형태 Y 표시 수</text>
+<text x="845" y="860" font-size="20" font-weight="700" text-anchor="start">국가</text>
+<text x="1065" y="860" font-size="20" font-weight="700" text-anchor="middle">운영 기록</text>
+<text x="1210" y="860" font-size="20" font-weight="700" text-anchor="middle">학사</text>
+<text x="1335" y="860" font-size="20" font-weight="700" text-anchor="middle">석사</text>
+<text x="1460" y="860" font-size="20" font-weight="700" text-anchor="middle">박사</text>
+<line x1="840" y1="880" x2="1510" y2="880" stroke="#dfe6ed" stroke-width="1"/>
+<text x="845" y="937" font-size="25" font-weight="600" text-anchor="start">베트남</text>
+<text x="1065" y="937" font-size="25" font-weight="600" text-anchor="middle">38</text>
+<text x="1210" y="937" font-size="25" font-weight="600" text-anchor="middle">31</text>
+<text x="1335" y="937" font-size="25" font-weight="600" text-anchor="middle">4</text>
+<text x="1460" y="937" font-size="25" font-weight="600" text-anchor="middle">0</text>
+<line x1="840" y1="957" x2="1510" y2="957" stroke="#dfe6ed" stroke-width="1"/>
+<text x="845" y="1002" font-size="25" font-weight="600" text-anchor="start">태국</text>
+<text x="1065" y="1002" font-size="25" font-weight="600" text-anchor="middle">32</text>
+<text x="1210" y="1002" font-size="25" font-weight="600" text-anchor="middle">16</text>
+<text x="1335" y="1002" font-size="25" font-weight="600" text-anchor="middle">2</text>
+<text x="1460" y="1002" font-size="25" font-weight="600" text-anchor="middle">0</text>
+<line x1="840" y1="1022" x2="1510" y2="1022" stroke="#dfe6ed" stroke-width="1"/>
+<text x="845" y="1067" font-size="25" font-weight="600" text-anchor="start">인도</text>
+<text x="1065" y="1067" font-size="25" font-weight="600" text-anchor="middle">23</text>
+<text x="1210" y="1067" font-size="25" font-weight="600" text-anchor="middle">10</text>
+<text x="1335" y="1067" font-size="25" font-weight="600" text-anchor="middle">5</text>
+<text x="1460" y="1067" font-size="25" font-weight="600" text-anchor="middle">2</text>
+<line x1="840" y1="1087" x2="1510" y2="1087" stroke="#dfe6ed" stroke-width="1"/>
+<text x="845" y="1132" font-size="25" font-weight="600" text-anchor="start">독일</text>
+<text x="1065" y="1132" font-size="25" font-weight="600" text-anchor="middle">21</text>
+<text x="1210" y="1132" font-size="25" font-weight="600" text-anchor="middle">8</text>
+<text x="1335" y="1132" font-size="25" font-weight="600" text-anchor="middle">8</text>
+<text x="1460" y="1132" font-size="25" font-weight="600" text-anchor="middle">7</text>
+<line x1="840" y1="1152" x2="1510" y2="1152" stroke="#dfe6ed" stroke-width="1"/>
+<text x="840" y="1190" font-size="18" fill="#5c6e80" style="fill:#5c6e80">한 기관이 여러 교육 형태에 해당할 수 있음.</text>
+<text x="840" y="1220" font-size="17" fill="#5c6e80" style="fill:#5c6e80">목록의 0을 해당 국가 전체의 부재나 지원 부족으로 단정하지 않음.</text>
+<text x="65" y="1291" font-size="19" fill="#5c6e80" style="fill:#5c6e80">출처: 공공데이터포털 한국국제교류재단 공개 원자료. 수집 시점과 자료 기준연도는 다름.</text>
+<text x="65" y="1326" font-size="18" fill="#5c6e80" style="fill:#5c6e80">자료 ID: 15147090 / 15133221 / 15060037 / 15112880 / 15041591</text>
+<text x="65" y="1361" font-size="18" fill="#5c6e80" style="fill:#5c6e80">계산·기간·해석의 한계 및 전체 출처는 함께 제공한 분석보고서와 재현표 참조.</text>
+</svg>

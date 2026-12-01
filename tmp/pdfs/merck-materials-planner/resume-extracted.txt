@@ -1,0 +1,50 @@
+Sanghyeop Lee
+MATERIALS COORDINATION | INVENTORY CONTROL | DATA ANAL YSIS
+Y ongin, Republic of Korea | +82 10-9927-7285 | hyeop7285@gmail.com
+Professional Summary
+Manufacturing operations professional with over two years in inventory control and supplier coordination.
+Combines shortage prevention with project-based Python/SQL analysis and forecasting.
+Relevant Experience
+Semi Industry Co., Ltd. Mar. 2021 - Apr. 2023
+Production Staff - Materials & Shipment Operations Hwaseong, South Korea
+• Reviewed in-house ERP production plans and checked inventory two to three times weekly across 20+
+paper-core specifications and packaging materials; reported stock discrepancies and replenishment
+needs to production management.
+• Flagged a material shortage, confirmed upcoming needs, and coordinated an approved urgent 100-unit
+purchase and temporary storage. Arranged delivery within one business day instead of four, keeping
+production running.
+• Prepared approved purchase orders and coordinated delivery dates with two suppliers; matched received
+quantities to delivery notes and forwarded verified purchasing and receiving records to management.
+• Coordinated urgent dispatch and shipment priorities with production, sales, and delivery teams; shared
+schedule changes and delivery status to support timely customer fulfillment.
+• Handled returned products through rework, repackaging, re-shipment, or approved disposal and reported
+completion to production management.
+• Proposed a materials handoff change that reduced estimated daily transport trips from eight to five and
+shortened packaging interruptions by approximately 30 minutes.
+Korea Institute of Science & Technology Information (KISTI) Sep. 2020 - Dec. 2020
+Data Curation Assistant - Temporary Role Daejeon, South Korea
+• Processed text from approximately 1,100 research papers and curated R&D report data; checked records
+for missing information, inconsistent institution names, and formatting errors.
+Selected Data Projects
+Trade Data Forecasting Nov. 2025 - Dec. 2025
+Kookmin University Big Data Competition - Four-person Team Project
+• Aggregated monthly product trade values into time-series data; analyzed lead-lag correlations across up
+to eight months and identified 3,539 candidate product pairs.
+• Built a LightGBM regression model to forecast trade values and prepared competition submissions; the
+team achieved a top 16.5% result on Dacon.
+AIRadar Feb. 2026 - Mar. 2026
+SSAFY Training Project - AI & Data Analytics
+• Wrote PostgreSQL queries to filter records by date and source and aggregate keyword mentions for
+dashboard reporting; developed Python-based analysis features.
+Education & Training
+Samsung Software & AI Academy for Youth (SSAFY) Jul. 2025 - Jun. 2026
+Python/AI Training, 14th Cohort South Korea
+• Completed 1,628 hours of training and four team projects; used Jira/Notion for task tracking and
+handovers, presented three projects, and received an SSAFY Excellence Award (May 2026).
+Ajou University Mar. 2018 - Feb. 2021
+Bachelor of Arts in Psychology Suwon, South Korea
+Skills & Languages
+Tools: Excel (record maintenance; foundational Pivot Tables), in-house ERP , Python, SQL (PostgreSQL;
+projects), Word, PowerPoint, Jira, Notion.
+Languages: Korean (native); English: TOEIC 940 (Dec. 2024), OPIc Intermediate High (Oct. 2026).
+Certification: Advanced Data Analytics Semi-Professional (ADsP), Mar. 2023.

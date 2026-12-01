@@ -1,0 +1,10 @@
+{
+  "original_sha256": "acb7d106b353c2910561e93789a41682536b868bc59c2d885c9aeb5de236ebe4",
+  "changed_parts": [
+    "word/document.xml",
+    "docProps/core.xml"
+  ],
+  "preserved_parts": 25,
+  "identical_section_properties": 4,
+  "original_rule_preserved": true
+}

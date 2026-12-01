@@ -24,3 +24,7 @@
 ## Mac OS X metadata files:
 *.DS_Store
 
+.gstack/
+
+# Large source archive retained locally for KF interview analysis.
+/output/kf-interview-analysis/raw/15162758.zip

@@ -1,0 +1,14 @@
+{
+  "pages": 1,
+  "body_words": 273,
+  "font_pt": 11,
+  "visual_review": "Final rendered page inspected; no clipping or overlaps.",
+  "pdf_text_matches_plain_text": true,
+  "embedded_fonts": {
+    "/JWUFRM+NimbusSanL-Bold": true,
+    "/CFAHNC+NimbusSanL-Regu": true,
+    "/MUQHVU+PdfTeX-Space": true
+  },
+  "final_file": "/Users/tyler_lee/Developer/GitHub/Awesome-CV/output/pdf/Sanghyeop_Lee_Merck_Junior_Materials_Planner_Cover_Letter.pdf",
+  "sha256": "77ef48034619fe5fbfce8fd251c50f0a427170245b07443869bb7b8776842b86"
+}

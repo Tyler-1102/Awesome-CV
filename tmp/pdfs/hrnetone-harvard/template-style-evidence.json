@@ -1,0 +1,145 @@
+{
+  "input": "/Users/tyler_lee/Developer/GitHub/Awesome-CV/output/hrnetone/harvard/Harvard_2025_Bullet_Template_Original.docx",
+  "fonts_by_char_count": {
+    "Calibri": 2076
+  },
+  "direct_run_formatting_runs": 165,
+  "direct_paragraph_formatting_paragraphs": 45,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 2,
+      "text": "Firstname Lastname",
+      "style": "Normal"
+    },
+    {
+      "para_index": 10,
+      "text": "Harvard University\tCambridge, MA",
+      "style": "Normal"
+    },
+    {
+      "para_index": 14,
+      "text": "Study Abroad [Note: If Applicable]\tCity, Country",
+      "style": "Normal"
+    },
+    {
+      "para_index": 17,
+      "text": "High School Name\tCity, State",
+      "style": "Normal"
+    },
+    {
+      "para_index": 20,
+      "text": "Experience",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 23,
+      "text": " Organization\tCity, State",
+      "style": "Normal"
+    },
+    {
+      "para_index": 24,
+      "text": "Position Title\t Month Year \u2013 Month Year",
+      "style": "Normal"
+    },
+    {
+      "para_index": 30,
+      "text": "Organization\tCity, State",
+      "style": "Normal"
+    },
+    {
+      "para_index": 31,
+      "text": "Position Title\tMonth Year \u2013 Month Year",
+      "style": "Normal"
+    },
+    {
+      "para_index": 38,
+      "text": "Organization\tCity, State",
+      "style": "Normal"
+    },
+    {
+      "para_index": 39,
+      "text": "Role\t Month Year \u2013 Month Year",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 44,
+      "text": "Skills & Interests [Note: Optional]",
+      "style": "Normal"
+    },
+    {
+      "para_index": 46,
+      "text": "Language: List foreign languages and your level of fluency",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 47,
+      "text": "Laboratory: List scientific / research lab techniques or tools [If Applicable]",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 48,
+      "text": "Interests: List activities you enjoy that may spark interview conversation",
+      "style": "Body Text"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 2,
+        "text": "Firstname Lastname",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 4,
+        "text": "",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 5,
+        "text": "",
+        "style": "Body Text"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 2,
+        "run_text": "Firstname",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": " Lastname",
+        "style": "Normal"
+      },
+      {
+        "para_index": 7,
+        "run_text": "Home",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 7,
+        "run_text": " or Campus",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 7,
+        "run_text": " Street Address \u2022 City, State Zip \u2022 ",
+        "style": "Body Text"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

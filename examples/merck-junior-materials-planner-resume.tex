@@ -1,0 +1,90 @@
+%!TEX TS-program = pdflatex
+%!TEX encoding = UTF-8 Unicode
+% Target: Merck Electronics, Junior Materials Planner (1-year contract), Siheung.
+% LinkedIn job 4488090998; corresponding official requisition 305690.
+% Checked in a live browser 2026-11-26: official job description and Apply Now are available.
+% Facts: existing manufacturing resumes, latest HRnetOne revision, and the user's Korean resume.
+% Urgent purchase: 100 units; OPIc: Intermediate High, Oct. 2026.
+% Forecasting and SQL are project experience, not professional supply planning experience.
+% No claim of SAP/APO, Power BI, advanced Excel, chemical handling, or S&OP ownership.
+\documentclass[10pt,a4paper]{article}
+\usepackage[left=1.65cm,right=1.65cm,top=1.25cm,bottom=1.3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pdfinterwordspaceon
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\definecolor{accent}{HTML}{24516A}
+\definecolor{body}{HTML}{303840}
+\definecolor{muted}{HTML}{56616B}
+\hypersetup{colorlinks=true,urlcolor=body,
+  pdftitle={Sanghyeop Lee - Merck - Junior Materials Planner Resume},
+  pdfauthor={Sanghyeop Lee},
+  pdfsubject={Junior Materials Planner, Siheung - Requisition 305690}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.2em,label=\textbullet,itemsep=2pt,topsep=3pt,parsep=0pt,partopsep=0pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\newcommand{\ressection}[1]{\par\vspace{7pt}{\fontsize{12.5}{15}\selectfont\bfseries\color{accent}#1}\par\vspace{3pt}{\color{accent}\hrule height .4pt}\vspace{4pt}}
+\newcommand{\role}[4]{\par\vspace{3pt}{\bfseries #1}\hfill{\small\color{muted}#3}\par{\small\color{muted}#2\hfill #4}\par}
+\newcommand{\skill}[2]{\par\vspace{2pt}\textbf{#1}\enspace #2}
+\begin{document}
+\color{body}
+\fontsize{10.5}{12.6}\selectfont
+\raggedright
+\begin{center}
+{\fontsize{25}{29}\selectfont\bfseries Sanghyeop Lee}\par\vspace{3pt}
+{\small\color{accent}MATERIALS COORDINATION\quad\textbar\quad INVENTORY CONTROL\quad\textbar\quad DATA ANALYSIS}\par\vspace{3pt}
+{\small Yongin, Republic of Korea\quad\textbar\quad +82 10-9927-7285\quad\textbar\quad\href{mailto:hyeop7285@gmail.com}{hyeop7285@gmail.com}}
+\end{center}
+\vspace{-5pt}
+
+\ressection{Professional Summary}
+Manufacturing operations professional with over two years in inventory control and supplier coordination. Combines shortage prevention with project-based Python/SQL analysis and forecasting.
+
+\ressection{Relevant Experience}
+\role{Semi Industry Co., Ltd.}{Production Staff - Materials \& Shipment Operations}{Mar. 2021 - Apr. 2023}{Hwaseong, South Korea}
+\begin{itemize}
+  \item Reviewed in-house ERP production plans and checked inventory two to three times weekly across 20+ paper-core specifications and packaging materials; reported stock discrepancies and replenishment needs to production management.
+  \item Flagged a material shortage, confirmed upcoming needs, and coordinated an approved urgent 100-unit purchase and temporary storage. Arranged delivery within one business day instead of four, keeping production running.
+  \item Prepared approved purchase orders and coordinated delivery dates with two suppliers; matched received quantities to delivery notes and forwarded verified purchasing and receiving records to management.
+  \item Coordinated urgent dispatch and shipment priorities with production, sales, and delivery teams; shared schedule changes and delivery status to support timely customer fulfillment.
+  \item Handled returned products through rework, repackaging, re-shipment, or approved disposal and reported completion to production management.
+  \item Proposed a materials handoff change that reduced estimated daily transport trips from eight to five and shortened packaging interruptions by approximately 30 minutes.
+\end{itemize}
+
+\role{Korea Institute of Science \& Technology Information (KISTI)}{Data Curation Assistant - Temporary Role}{Sep. 2020 - Dec. 2020}{Daejeon, South Korea}
+\begin{itemize}
+  \item Processed text from approximately 1,100 research papers and curated R\&D report data; checked records for missing information, inconsistent institution names, and formatting errors.
+\end{itemize}
+
+\ressection{Selected Data Projects}
+\role{Trade Data Forecasting}{Kookmin University Big Data Competition - Four-person Team Project}{Nov. 2025 - Dec. 2025}{}
+\begin{itemize}
+  \item Aggregated monthly product trade values into time-series data; analyzed lead-lag correlations across up to eight months and identified 3,539 candidate product pairs.
+  \item Built a LightGBM regression model to forecast trade values and prepared competition submissions; the team achieved a top 16.5\% result on Dacon.
+\end{itemize}
+
+\role{AIRadar}{SSAFY Training Project - AI \& Data Analytics}{Feb. 2026 - Mar. 2026}{}
+\begin{itemize}
+  \item Wrote PostgreSQL queries to filter records by date and source and aggregate keyword mentions for dashboard reporting; developed Python-based analysis features.
+\end{itemize}
+
+\ressection{Education \& Training}
+\role{Samsung Software \& AI Academy for Youth (SSAFY)}{Python/AI Training, 14th Cohort}{Jul. 2025 - Jun. 2026}{South Korea}
+\begin{itemize}
+  \item Completed 1,628 hours of training and four team projects; used Jira/Notion for task tracking and handovers, presented three projects, and received an SSAFY Excellence Award (May 2026).
+\end{itemize}
+\role{Ajou University}{Bachelor of Arts in Psychology}{Mar. 2018 - Feb. 2021}{Suwon, South Korea}
+
+\ressection{Skills \& Languages}
+\skill{Tools:}{Excel (record maintenance; foundational Pivot Tables), in-house ERP, Python, SQL (PostgreSQL; projects), Word, PowerPoint, Jira, Notion.}
+\skill{Languages:}{Korean (native); English: TOEIC 940 (Dec. 2024), OPIc Intermediate High (Oct. 2026).}
+\skill{Certification:}{Advanced Data Analytics Semi-Professional (ADsP), Mar. 2023.}
+\end{document}

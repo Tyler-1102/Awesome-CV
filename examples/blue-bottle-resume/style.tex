@@ -1,0 +1,38 @@
+% Shared styling for the Blue Bottle application documents.
+\definecolor{awesome}{HTML}{087D9B}
+\definecolor{text}{HTML}{303840}
+\definecolor{graytext}{HTML}{4E5963}
+\definecolor{lighttext}{HTML}{67727B}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\renewcommand*{\headerpositionstyle}[1]{{\fontsize{9pt}{11pt}\bodyfont\scshape\color{awesome} #1}}
+\renewcommand*{\headeraddressstyle}[1]{{\fontsize{9pt}{11pt}\headerfont\color{graytext} #1}}
+\renewcommand*{\headersocialstyle}[1]{{\fontsize{8.5pt}{11pt}\headerfont\color{text} #1}}
+\renewcommand*{\sectionstyleface}[1]{{\fontsize{13pt}{16pt}\bodyfont\bfseries #1}}
+\renewcommand*{\paragraphstyle}{\fontsize{10pt}{13pt}\bodyfont\upshape\color{text}\raggedright}
+\renewcommand*{\descriptionstyle}[1]{{\fontsize{10pt}{13pt}\bodyfont\upshape\color{text} #1}}
+\renewcommand*{\entrypositionstyle}[1]{{\fontsize{8.7pt}{11pt}\bodyfont\scshape\color{graytext} #1}}
+\renewcommand*{\entrydatestyle}[1]{{\fontsize{8.7pt}{11pt}\bodyfont\upshape\color{graytext} #1}}
+\renewcommand*{\entrylocationstyle}[1]{{\fontsize{9pt}{11pt}\bodyfont\upshape\color{awesome} #1}}
+\renewcommand*{\skilltypestyle}[1]{{\fontsize{9.5pt}{12pt}\bodyfont\bfseries\color{darktext} #1}}
+\renewcommand*{\skillsetstyle}[1]{{\fontsize{9.5pt}{12pt}\bodyfont\color{text} #1}}
+\renewcommand*{\lettertextstyle}{\fontsize{11pt}{16pt}\bodyfont\upshape\color{text}}
+
+% Keep prose and bullet text left aligned without splitting words across lines.
+\renewenvironment{cvitems}{%
+  \vspace{-4mm}
+  \begin{flushleft}
+  \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
+    \setlength{\parskip}{0pt}
+    \renewcommand{\labelitemi}{\bullet}
+    \raggedright
+}{%
+  \end{itemize}
+  \end{flushleft}
+  \vspace{1mm}
+}
+
+\renewenvironment{cvletter}{\lettertextstyle\raggedright}{}

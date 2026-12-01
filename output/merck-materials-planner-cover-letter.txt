@@ -1,0 +1,14 @@
+Application for Junior Materials Planner - Requisition 305690
+
+Dear Merck Hiring Team,
+
+I am applying for the Junior Materials Planner position in Siheung. My experience in inventory control, purchasing support, and supplier coordination has shown me how accurate stock information and timely follow-up keep production running. I want to build on this foundation in Merck's specialty gas business, connecting day-to-day execution with materials planning.
+
+At Semi Industry Co., Ltd., I reviewed production plans in an in-house ERP and coordinated materials with suppliers and internal teams. When I identified a potential shortage, I confirmed upcoming needs, reported the risk, and obtained approval for an urgent 100-unit purchase. I then coordinated supplier delivery and temporary storage, arranging receipt within one business day rather than four. Production continued without interruption. This experience shaped my approach to supply issues: check the facts, raise the risk early, and follow the agreed action through to completion.
+
+I have also strengthened my analytical skills through 1,628 hours of Python/AI training at SSAFY and team projects. In a trade-data forecasting competition, I aggregated monthly trade values, analyzed lead-lag relationships, and built a LightGBM regression model. In AIRadar, I used PostgreSQL to filter and aggregate data for dashboard reporting. These projects gave me practice in turning complex data into structured information and communicating results.
+
+At Merck, I would bring this combination of manufacturing experience and data analysis to inventory monitoring, supplier follow-up, and the preparation of planning inputs and supply reports. I would also build proficiency in your SAP-based planning processes and learn the safety and regulatory requirements of specialty gas supply. I would welcome the opportunity to discuss how I can contribute to your Integrated Supply Chain team. Thank you for your consideration.
+
+Sincerely,
+Sanghyeop Lee

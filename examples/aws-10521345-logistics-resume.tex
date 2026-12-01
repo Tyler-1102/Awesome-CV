@@ -1,0 +1,138 @@
+%!TEX TS-program = lualatex
+%!TEX encoding = UTF-8 Unicode
+% Target: AWS Data Center Logistics Specialist, Seoul, Job ID 10521345.
+% Source: https://www.amazon.jobs/en/jobs/10521345/data-center-logistics-specialist
+% Design and voice: Air Liquide resume, which the user reports passed screening.
+% Facts: existing AWS, Air Liquide, Blue Bottle and Bel sources.
+% No direct data center, WMS, invoice reconciliation, or fluent spoken English claim.
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=1.6cm, top=1.1cm, right=1.6cm, bottom=1.25cm, footskip=.5cm}
+
+\definecolor{awesome}{HTML}{24516A}
+\definecolor{text}{HTML}{303840}
+\definecolor{graytext}{HTML}{4E5963}
+\definecolor{lighttext}{HTML}{67727B}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\renewcommand*{\headerpositionstyle}[1]{{\fontsize{9pt}{11pt}\bodyfont\scshape\color{awesome} #1}}
+\renewcommand*{\headeraddressstyle}[1]{{\fontsize{9pt}{11pt}\headerfont\color{graytext} #1}}
+\renewcommand*{\headersocialstyle}[1]{{\fontsize{8.5pt}{11pt}\headerfont\color{text} #1}}
+\renewcommand*{\sectionstyleface}[1]{{\fontsize{13pt}{16pt}\bodyfont\bfseries #1}}
+\renewcommand*{\paragraphstyle}{\fontsize{10pt}{13pt}\bodyfont\upshape\color{text}\raggedright}
+\renewcommand*{\descriptionstyle}[1]{{\fontsize{10pt}{13pt}\bodyfont\upshape\color{text} #1}}
+\renewcommand*{\entrypositionstyle}[1]{{\fontsize{8.7pt}{11pt}\bodyfont\scshape\color{graytext} #1}}
+\renewcommand*{\entrydatestyle}[1]{{\fontsize{8.7pt}{11pt}\bodyfont\upshape\color{graytext} #1}}
+\renewcommand*{\entrylocationstyle}[1]{{\fontsize{9pt}{11pt}\bodyfont\upshape\color{awesome} #1}}
+\renewcommand*{\skilltypestyle}[1]{{\fontsize{9.5pt}{12pt}\bodyfont\bfseries\color{darktext} #1}}
+\renewcommand*{\skillsetstyle}[1]{{\fontsize{9.5pt}{12pt}\bodyfont\color{text} #1}}
+\renewenvironment{cvitems}{%
+  \vspace{-4mm}
+  \begin{flushleft}
+  \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
+    \setlength{\parskip}{0pt}
+    \renewcommand{\labelitemi}{\bullet}
+    \raggedright
+}{%
+  \end{itemize}
+  \end{flushleft}
+  \vspace{2mm}
+}
+
+\name{Sanghyeop}{Lee}
+\position{Logistics Operations{\enskip\cdotp\enskip}Inventory \& Supplier Coordination}
+\address{Yongin, Republic of Korea}
+\mobile{(+82) 10-9927-7285}
+\email{hyeop7285@gmail.com}
+
+\hypersetup{
+  pdftitle={Sanghyeop Lee - AWS - Data Center Logistics Specialist Resume},
+  pdfauthor={Sanghyeop Lee},
+  pdfsubject={Data Center Logistics Specialist, Seoul - Job ID 10521345}
+}
+
+\begin{document}
+\makecvheader[C]
+
+\cvsection{Professional Summary}
+
+\begin{cvparagraph}
+Logistics operations professional with over two years of manufacturing experience in inventory control, materials purchasing, and shipment coordination. Combines accurate receiving records and timely supplier follow-up with hands-on ERP, Excel, and data analysis skills to keep operations moving.
+\end{cvparagraph}
+
+\cvsection{Relevant Experience}
+\begin{cventries}
+  \cventry
+    {Materials \& Logistics Coordinator}
+    {SEMI INDUSTRIES CO., LTD}
+    {Hwaseong, South Korea}
+    {Mar. 2021 - Apr. 2023}
+    {
+      \begin{cvitems}
+        \item {Checked inventory two to three times weekly across 20+ paper-core specifications and packaging materials; investigated discrepancies and communicated stock levels and replenishment needs to production management.}
+        \item {Prevented a material shortage by confirming demand, obtaining approval for an urgent 100-unit order, and coordinating supplier delivery and temporary storage. Materials arrived before stock ran out, keeping production running.}
+        \item {Prepared approved purchase orders, coordinated a key supplier's lead time of two to four days, and matched received quantities to delivery notes before passing verified records to management.}
+        \item {Used an in-house ERP for production plans and labels; packaged and barcode-verified approximately 120 rolls and 16 pallets daily, coordinating shipment priorities with production management and the logistics team.}
+        \item {Handled returned products through rework, repackaging, relabeling, re-shipment, or approved disposal, and reported completion to production management.}
+        \item {Proposed a materials handoff change that reduced estimated daily transport trips from eight to five and shortened packaging interruptions by approximately 30 minutes.}
+      \end{cvitems}
+    }
+  \par
+  \cventry
+    {Data Curation Assistant}
+    {Korea Institute of Science \& Technology Information (KISTI)}
+    {Daejeon, South Korea}
+    {Sep. 2020 - Dec. 2020}
+    {
+      \begin{cvitems}
+        \item {Processed text from approximately 1,100 scientific papers and curated national R\&D report data; checked omissions, institution names, and formatting to maintain accurate, traceable records.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Additional Experience}
+\begin{cventries}
+  \cventry
+    {Part-time English Instructor}
+    {Gongteo English}
+    {South Korea}
+    {Dec. 2023 - Sep. 2024}
+    {
+      \begin{cvitems}
+        \item {Taught approximately 30 students and maintained textbook inventory, attendance, and assessment records in Excel.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Education \& Relevant Training}
+\begin{cventries}
+  \cventry
+    {AI \& IT Training, 14th Cohort}
+    {Samsung Software \& AI Academy for Youth (SSAFY)}
+    {South Korea}
+    {Jul. 2025 - Jun. 2026}
+    {
+      \begin{cvitems}
+        \item {Completed 1,628 hours of training and four team projects; used Python for data processing and Jira/Notion to track tasks, document process changes, and prepare handovers.}
+        \item {Built dashboards and project metrics, presented final results for three projects, and received an SSAFY Excellence Award from Samsung Electronics.}
+      \end{cvitems}
+    }
+  \vspace{1mm}
+  \cventry
+    {Bachelor of Arts in Psychology}
+    {Ajou University}
+    {Suwon, South Korea}
+    {Mar. 2018 - Feb. 2021}
+    {}
+\end{cventries}
+
+\cvsection{Skills \& Languages}
+\begin{cvskills}
+  \cvskill{Operations}{Inventory control, purchase orders, receiving checks, supplier coordination, shipment preparation, returns}
+  \cvskill{Systems \& Tools}{In-house ERP, Excel (record maintenance and stock tracking), Word, PowerPoint, Python, Jira, Notion}
+  \cvskill{Languages}{Korean (native); English: TOEIC 940 (Dec. 2024), OPIc IM3 (Mar. 2026)}
+  \cvskill{Certification}{Advanced Data Analytics Semi-Professional (ADsP), Mar. 2023}
+\end{cvskills}
+\end{document}

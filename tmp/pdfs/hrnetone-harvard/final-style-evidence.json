@@ -1,0 +1,135 @@
+{
+  "input": "/Users/tyler_lee/Developer/GitHub/Awesome-CV/output/hrnetone/harvard/Sanghyeop_Lee_HRnetOne_Harvard_Resume.docx",
+  "fonts_by_char_count": {
+    "Calibri": 2892
+  },
+  "direct_run_formatting_runs": 51,
+  "direct_paragraph_formatting_paragraphs": 44,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 2,
+      "text": "Sanghyeop Lee",
+      "style": "Normal"
+    },
+    {
+      "para_index": 13,
+      "text": "Ajou University\tSuwon, KR",
+      "style": "Normal"
+    },
+    {
+      "para_index": 18,
+      "text": "Experience",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 21,
+      "text": "Gongteo English\tYongin, KR",
+      "style": "Normal"
+    },
+    {
+      "para_index": 22,
+      "text": "Part-time English Instructor\tDec 2023 \u2013 Sep 2024",
+      "style": "Normal"
+    },
+    {
+      "para_index": 26,
+      "text": "Semi Industry Co., Ltd.\tHwaseong, KR",
+      "style": "Normal"
+    },
+    {
+      "para_index": 27,
+      "text": "Production Staff \u2014 Materials and Shipment Operations\tMar 2021 \u2013 Apr 2023",
+      "style": "Normal"
+    },
+    {
+      "para_index": 31,
+      "text": "Korea Institute of Science and Technology Information\tDaejeon, KR",
+      "style": "Normal"
+    },
+    {
+      "para_index": 32,
+      "text": "Data Curation Assistant \u2014 Temporary Role\tSep 2020 \u2013 Dec 2020",
+      "style": "Normal"
+    },
+    {
+      "para_index": 36,
+      "text": "NOTAV Labor Management Service\tSSAFY",
+      "style": "Normal"
+    },
+    {
+      "para_index": 37,
+      "text": "Two-person Training Project\tNov 2025 \u2013 Dec 2025",
+      "style": "Normal"
+    },
+    {
+      "para_index": 43,
+      "text": "Psychology Research Study Group, Ajou University\tSuwon, KR",
+      "style": "Normal"
+    },
+    {
+      "para_index": 44,
+      "text": "Member and Vice President\tMar 2018 \u2013 Dec 2019",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 2,
+        "text": "Sanghyeop Lee",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 4,
+        "text": "",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 5,
+        "text": "",
+        "style": "Body Text"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 2,
+        "run_text": "Sanghyeop Lee",
+        "style": "Normal"
+      },
+      {
+        "para_index": 7,
+        "run_text": "Yongin, South Korea \u2022 hyeop7285@gmail.com \u2022 +82 10-9927-7285",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 9,
+        "run_text": "Summary",
+        "style": "Heading 1"
+      },
+      {
+        "para_index": 10,
+        "run_text": "Psychology graduate and HRM Expert certificate holder with over two years of ope",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 12,
+        "run_text": "Education and Qualifications",
+        "style": "Heading 1"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

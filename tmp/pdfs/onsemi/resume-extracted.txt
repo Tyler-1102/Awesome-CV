@@ -1,0 +1,49 @@
+Sanghyeop Lee
+SUPPL Y CHAIN COORDINA TION | INVENTORY CONTROL | DA T A ANAL YSIS
+Y ongin, Republic of Korea | (+82) 10-9927-7285 | hyeop7285@gmail.com
+Professional Summary
+Supply chain operations professional with over two years of manufacturing experience in inventory control,
+purchasing support, and shipment coordination. Experienced in identifying material shortages, verifying
+operational records, and coordinating timely responses across teams. Adds Python-based data processing and
+dashboard development through four team projects, with clear documentation that helps colleagues act on shared
+information.
+Relevant Experience
+SEMI INDUSTRIES CO., LTD Mar. 2021 – Apr. 2023
+Materials & Logistics Coordinator Hwaseong, South Korea
+• Identiﬁed a stockout risk from repeated production requirements of 40 units per day; conﬁrmed upcoming
+needs, reported the risk, and coordinated an approved urgent 100-unit purchase and supplier delivery .
+Materials arrived before stock ran out, keeping production running without interruption.
+• Reviewed daily production plans in an in-house ERP and checked inventory two to three times weekly across
+20+ paper-core speciﬁcations and packaging materials; investigated discrepancies and reported stock levels
+and replenishment needs to management.
+• Prepared approved purchase orders and coordinated a key supplier’s 2–4 day lead time; matched received
+quantities to delivery notes and forwarded veriﬁed records to management.
+• Coordinated shipment schedules and urgent dispatch priorities with production, sales, and delivery teams to
+support timely fulﬁllment.
+Korea Institute of Science & Technology Information (KISTI) Sep. – Dec. 2020
+Data Curation Assistant Daejeon, South Korea
+• Processed text from approximately 1,100 scientiﬁc papers and curated national R&D report data; checked
+omissions, institution names, and formatting to maintain accurate, traceable records.
+Gongteo English Dec. 2023 – Sep. 2024
+Part-time English Instructor South Korea
+• T aught approximately 30 students, shared individual learning progress with parents, and maintained
+attendance, assessment, and textbook inventory records in Excel.
+Education & Data Projects
+Samsung Software & AI Academy for Y outh (SSAFY) Jul. 2025 – Jun. 2026
+AI & IT T raining, 14th Cohort South Korea
+• Completed 1,628 hours of training and four team projects; used Python to process and organize data and built
+dashboards and operational metrics.
+• Used Jira and Notion to track tasks, document changes, and prepare handovers; delivered ﬁnal presentations
+for three projects. One project received an SSAFY Excellence Award from Samsung Electronics.
+AI & Big-Data Competition T eam project
+• Created a shared Notion log of model changes, rationale, results, and ﬁles so teammates could compare
+experiments and build on previous work.
+Ajou University Mar. 2018 – Feb. 2021
+Bachelor of Arts in Psychology Suwon, South Korea
+Skills & Languages
+Supply chain: Inventory discrepancy investigation, replenishment support, supplier lead-time coordination,
+purchase orders, shipment priorities.
+Tools: Excel (record maintenance; foundational Pivot T ables), Python (data processing), in-house ERP
+(production-plan review), Word, PowerPoint, Jira, Notion.
+Languages: Korean (native); English: TOEIC 940 (Dec. 2024), OPIc IM3 (Mar. 2026).
+Certiﬁcation: Advanced Data Analytics Semi-Professional (ADsP), Mar. 2023.
